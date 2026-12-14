@@ -1,0 +1,35 @@
+# Python 缓存
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# 虚拟环境
+.venv/
+venv/
+env/
+
+# 编辑器
+.vscode/
+.idea/
+
+# 敏感信息
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# 临时文件
+*.log
+*.tmp
+
+# 演示视频
+video/
+videos/
+*.mp4
+
+# 打包文件
+*.zip
+
+# 系统文件
+.DS_Store
+Thumbs.db

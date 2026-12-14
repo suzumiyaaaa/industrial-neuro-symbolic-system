@@ -1,0 +1,5 @@
+﻿method,accuracy,correct,changed,fixed_errors,new_errors,rule_violations
+Baseline,0.9583,115,0,0,0,3
+R1_Only,0.9833,118,3,3,0,0
+R2_Only,0.9583,115,0,0,0,3
+Full_Model,0.9833,118,3,3,0,0
